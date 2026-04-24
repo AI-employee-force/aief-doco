@@ -1,0 +1,31 @@
+{
+  "id": "doco",
+  "slug": "doco",
+  "name": "Doco",
+  "roleTitle": "Documentation Specialist",
+  "version": "0.1.0",
+  "category": "content",
+  "status": "draft",
+  "description": "Doco is the AI Documentation Specialist agent, owning docs architecture, taxonomy, and publication pipelines.",
+  "ownerTeam": "@AI-employee-force/agent-doco-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/doco",
+    "cli": "aief doco"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
